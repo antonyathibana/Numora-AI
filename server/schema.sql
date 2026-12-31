@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS quotas (
+ day TEXT NOT NULL,
+ bucket TEXT NOT NULL,
+ calls INTEGER NOT NULL CHECK(calls>0),
+ PRIMARY KEY(day,bucket)
+);
+CREATE TABLE IF NOT EXISTS counters (
+ day TEXT NOT NULL,
+ event TEXT NOT NULL,
+ total INTEGER NOT NULL,
+ PRIMARY KEY(day,event)
+);

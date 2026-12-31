@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.venv/
+.env
+*.sqlite*
+__pycache__/
+*.pyc
+.sites-runtime/
+*.log
